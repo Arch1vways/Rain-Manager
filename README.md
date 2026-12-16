@@ -4,16 +4,6 @@
 
 A modern Android manager for **LSPosed / Xposed modules** and **custom GitHub repositories**. Browse the Xposed module index, add any GitHub developer as a live source, track updates, and install releases with Root, Shizuku, or the standard Android installer.
 
-Forked from [rushiranpise/lsposed-modules-manager](https://github.com/rushiranpise/lsposed-modules-manager) with a redesigned interface, custom GitHub author sources, APK icon extraction, banner previews, and selectable app icons.
-
-## Features
-
-- **Universal Sources:** Browse the official Xposed Modules repository and add any **GitHub user or organization** as a custom source to track and install their releases in one place.
-- **Flexible Installation:** Install and batch-update APKs using **Root** (`libsu`), **Shizuku**, or the **system package installer**, or save release APKs directly to Downloads without installing.
-- **Smart Release Tracking:** Automatically checks source repositories and mirrors to pick the newest release, displays target `libxposed` API levels, and tracks installed modules and available updates.
-- **Rich Module Pages:** Automatically resolves repository banners and extracts real icons from release APKs, renders Markdown READMEs and changelogs, and includes built-in **README translation**.
-- **Clean Material 3 UI:** Built with Jetpack Compose featuring Home, Sources, Installed, and Library tabs, custom themes, localization, and **selectable app icons** (Default, Default+, Simple, Cardboard).
-
 ## Requirements
 
 - Android 8.0+ (`minSdk 26`)
